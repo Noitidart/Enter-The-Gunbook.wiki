@@ -11,3 +11,7 @@
 * [ ] FAB animation
 * [ ] vector icons for FAB
 * [ ] Card scroll (save multi items, swipe up and away to remove it, sort them by a attr_name)
+* [ ] On initial card show, spring animation
+
+## 1.2
+* [ ] See if I can get IBM Blumix/Watson API to pick from ONLY the names of the items in the list. Right now it uses the full english language. I think "Create Model" is the thing. Not "keywords"
