@@ -1,11 +1,12 @@
 ## 1.0 Release
 * [ ] recording working on android
 * [ ] entity text all on one page
+  * [x] using work around - not guranteed - i am just using smaller text
 * [ ] top right button to go to "search results" and top left to go back (disallow horizontal scrolling)
 * [ ] for numbers add in alt names that are hidden - "M16" == "M. sixteen"
 * [ ] image scaling pixelated
-* [ ] dont show "Quote"
-* [ ] see if can grab notes from "detail_url" page
+* [x] dont show "Quote"
+* [x] see if can grab notes from "detail_url" page
 
 ## 1.1
 * [ ] FAB animation
