@@ -1,7 +1,7 @@
 ## 1.0 Release
 * [ ] recording working on android
 * [x] <strike>entity text all on one page</strike> i had to use ScrollView, there was just too much data
-* [ ] top right button to go to "search results" and top left to go back (disallow horizontal scrolling)
+* [x] top right button to go to "search results" and top left to go back <strike>(disallow horizontal scrolling)</strike>
 * [ ] for numbers add in alt names that are hidden - "M16" == "M. sixteen"
 * [ ] image scaling pixelated
 * [x] dont show "Quote"
