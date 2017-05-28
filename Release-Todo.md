@@ -4,6 +4,7 @@
 * [x] top right button to go to "search results" and top left to go back <strike>(disallow horizontal scrolling)</strike>
 * [ ] for numbers add in alt names that are hidden - "M16" == "M. sixteen"
 * [ ] image scaling pixelated
+  * [x] using workaround of WebView to show it, even tried WebView toDataURL but its not working on iOS Safari
 * [x] dont show "Quote"
 * [x] see if can grab notes from "detail_url" page
 
