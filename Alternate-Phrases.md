@@ -10,7 +10,7 @@ The voice recognition system cannot understand numbers as letters. For example t
 | Com4nd0              | Commando                                         |
 | H4mmer               | Hammer                                           |
 | M16                  | M. Sixteen                                       |
-| M1911                | M. Ninteen Eleven, M One Nine One One            |
+| M1911                | M. Nineteen Eleven, M One Nine One One           |
 | MAC10                | Mac Ten                                          |
 | RUBE-ADYNE MK.II     | Aruba Dine MK Two                                |
 | RUBE-ADYNE Prototype | Aruba Dine Prototype                             |
