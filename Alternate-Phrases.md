@@ -2,20 +2,16 @@ The voice recognition system cannot understand numbers as letters. For example t
 
 |         Name         | Alternatives                                     |
 |:--------------------:|--------------------------------------------------|
-| 38 Special           | Thirty-eight Special, Three eight special        |
-| AK-47                | A K forty-seven                                  |
-| AKEY-47              | A key forty-seven                                |
-| Cold 45              | Cold forty-five                                  |
-| Colt 1851            | Colt eighteen fifty-one, Colt one eight five one |
-| Com4nd0              | Comando, Commando                                |
+| 38 Special           | Thirty Eight Special, Three eight special        |
+| AK-47                | A. K. Forty Seven                                |
+| AKEY-47              | A Key Forty Seven                                |
+| Cold 45              | Cold Forty Five                                  |
+| Colt 1851            | Colt eighteen fifty one, Colt one eight five one |
+| Com4nd0              | Commando                                         |
 | H4mmer               | Hammer                                           |
-| M16                  | I am sixteen                                        |
-| M1911                | M ninteen eleven, M one nine one one             |
-| MAC10                | Mac ten                                          |
-| RUBE-ADYNE MK.II     | Aruba Dine M K Two                               |
+| M16                  | M. Sixteen                                       |
+| M1911                | M. Ninteen Eleven, M One Nine One One            |
+| MAC10                | Mac Ten                                          |
+| RUBE-ADYNE MK.II     | Aruba Dine MK Two                                |
 | RUBE-ADYNE Prototype | Aruba Dine Prototype                             |
-| VertebraeK-47        | Vert A Break Forty Seven                         |
-|                      |                                                  |
-|                      |                                                  |
-|                      |                                                  |
-|                      |                                                  |
+| VertebraeK-47        | Verda Break Forty Seven                          |
