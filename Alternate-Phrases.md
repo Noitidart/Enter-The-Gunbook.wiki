@@ -3,7 +3,6 @@ The voice recognition system cannot understand numbers as letters. For example t
 |         Name         | Alternatives                                     |
 |:--------------------:|--------------------------------------------------|
 | 38 Special           | Thirty-eight Special, Three eight special        |
-| A.W.P.               | A double you P                                   |
 | AK-47                | A K forty-seven                                  |
 | AKEY-47              | A key forty-seven                                |
 | Cold 45              | Cold forty-five                                  |
