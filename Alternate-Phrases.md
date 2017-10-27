@@ -9,6 +9,7 @@ The voice recognition system cannot understand numbers as letters. For example t
 | Colt 1851            | Colt eighteen fifty one, Colt one eight five one |
 | Com4nd0              | Commando                                         |
 | H4mmer               | Hammer                                           |
+| M1                   | M. One                                           |
 | M16                  | M. Sixteen                                       |
 | M1911                | M. Nineteen Eleven, M One Nine One One           |
 | MAC10                | Mac Ten                                          |
