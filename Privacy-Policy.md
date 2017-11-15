@@ -10,7 +10,11 @@ The social features of commenting and voting also use a "display name" only feat
 Security is also important. All web requests happen over the `https` protocol. The only five places requests are made to:
 
 (1) Gamepdia at https://enterthegungeon.gamepedia.com/
+
 (2) My server where I host the comments/votes backend at http://gunbook.sundayschoolonline.org/
+
 (3) *Android Only* Google voice recognition service
+
 (4) *iOS 10+ Only* Apple voice recognition service
+
 (5) *iOS <= 9 Only* IBM Watson voice recognition service
