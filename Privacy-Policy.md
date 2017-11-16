@@ -1,5 +1,3 @@
-## Privacy Policy
-
 As a developer of Mozilla products, my mobile apps also are very privacy oriented:
 
 1. There are no ads.
